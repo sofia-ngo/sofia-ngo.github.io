@@ -66,6 +66,9 @@ function myFunction() {
 <FORM action="https://formsubmit.co/abhishekstar850@gmail.com" method="POST" enctype="multipart/form-data">
 <input type="hidden" name="_subject" value="New Admission Form - SOFIA NGO">
 <input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://sofia-ngo.github.io/thanks.html">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 
 <TR>
   <TD COLSPAN="3"><h1>ADMISSION FORM</H1></TD>
@@ -183,6 +186,15 @@ function myFunction() {
   document.addEventListener("input", update);
   document.addEventListener("change", update);
   form.addEventListener("reset", function () { setTimeout(update, 0); });
+  form.addEventListener("submit", function () {
+    btn.value = "Sending... please wait";
+    setTimeout(function () { btn.disabled = true; }, 0);
+    document.removeEventListener("input", update);
+    document.removeEventListener("change", update);
+  });
+  window.addEventListener("pageshow", function (e) {
+    if (e.persisted) { location.reload(); }
+  });
   update();
 })();
 </script>
