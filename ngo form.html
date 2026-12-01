@@ -133,7 +133,7 @@ function myFunction() {
 <TR>
 <TD><FONT COLOR=RED >* </FONT></TD>
 <TD Width="40%"><B><FONT SIZE=4 >GENDER :</B></FONT></TD>
- <TD Width="60%"><input type="RADIO" NAME=A>MALE<br><input type="RADIO" NAME=A>female<br><input type="RADIO" NAME=A>TRANSGENDER</TD>
+ <TD Width="60%"><input type="RADIO" NAME=A REQUIRED>MALE<br><input type="RADIO" NAME=A>female<br><input type="RADIO" NAME=A>TRANSGENDER</TD>
 </TR>
 
 
@@ -147,7 +147,7 @@ function myFunction() {
 <TR>
 <TD><FONT COLOR=RED >* </FONT></TD>
 <TD Width="40%"><B><FONT SIZE=4 >UPLOAD YOUR DOCUMENTS :</B></FONT></TD>
-<TD Width="60%"><input type="IMAGE" ><input type="FILE" ></TD>
+<TD Width="60%"><input type="FILE" REQUIRED></TD>
 </TR>
 
 
@@ -160,7 +160,7 @@ function myFunction() {
 
 <TR>
   
-<TD COLSPAN="3"><center><input type=submit class="form-submit-button"> &nbsp;&nbsp;&nbsp;<input type=reset  value=back  class="form-submit-button"></center></TD>
+<TD COLSPAN="3"><center><input type=submit class="form-submit-button" id="submitBtn" disabled title="Pehle saari details bharein"> &nbsp;&nbsp;&nbsp;<input type=reset  value=back  class="form-submit-button"></center></TD>
 </TR>
 
 
@@ -168,6 +168,22 @@ function myFunction() {
 </table>
 
 </div>
+
+<script>
+(function () {
+  var form = document.forms[0];
+  var btn = document.getElementById("submitBtn");
+  function update() {
+    var ready = form.checkValidity();
+    btn.disabled = !ready;
+    btn.title = ready ? "Form submit karein" : "Pehle saari details bharein";
+  }
+  document.addEventListener("input", update);
+  document.addEventListener("change", update);
+  form.addEventListener("reset", function () { setTimeout(update, 0); });
+  update();
+})();
+</script>
 
 <Br><br><br>
 
