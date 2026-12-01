@@ -63,7 +63,9 @@ function myFunction() {
 
 <table  style="max-width:100%;height:auto;">
 
-<FORM  METHOD="GET">
+<FORM action="https://formsubmit.co/abhishekstar850@gmail.com" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_subject" value="New Admission Form - SOFIA NGO">
+<input type="hidden" name="_template" value="table">
 
 <TR>
   <TD COLSPAN="3"><h1>ADMISSION FORM</H1></TD>
@@ -72,7 +74,7 @@ function myFunction() {
 <TR>
    <TD><FONT COLOR=RED >* </FONT></TD>
   <TD Width="40%"><B><FONT SIZE=4 >NAME: </B></FONT></TD>
-    <TD Width="60%"><input type="TEXT" REQUIRED placeholder="ENTER YOUR NAME"></TD>
+    <TD Width="60%"><input type="TEXT" name="Name" REQUIRED placeholder="ENTER YOUR NAME"></TD>
 </TR>
 
 
@@ -80,14 +82,14 @@ function myFunction() {
 
 <TD><FONT COLOR=RED >* </FONT></TD>
    <TD Width="40%"><B><FONT SIZE=4 >FATHERS NAME:</B></FONT></TD>
-<TD Width="60%"><input type="TEXT" REQUIRED placeholder="ENTER NAME"></TD>
+<TD Width="60%"><input type="TEXT" name="Father Name" REQUIRED placeholder="ENTER NAME"></TD>
 </TR>
 
 
 <TR>
 <TD><FONT COLOR=RED >* </FONT></TD>
 <TD Width="40%"><B><FONT SIZE=4 >MOTHERS NAME:</B></FONT></TD>
-<TD Width="60%"><input type="TEXT" REQUIRED placeholder="ENTER NAME"></TD>
+<TD Width="60%"><input type="TEXT" name="Mother Name" REQUIRED placeholder="ENTER NAME"></TD>
 </TR>
 
 
@@ -95,14 +97,14 @@ function myFunction() {
 
 <TD><FONT COLOR=RED >* </FONT></TD>
 <TD Width="40%"><B><FONT SIZE=4 >E-MAIL ID: </B></FONT></TD>
-<TD Width="60%"><input type="email" REQUIRED placeholder="ENTER YOUR E-MAIL ID"></TD>
+<TD Width="60%"><input type="email" name="email" REQUIRED placeholder="ENTER YOUR E-MAIL ID"></TD>
 </TR>
 
 
 <TR>
 <TD><FONT COLOR=RED >* </FONT></TD>
 <TD Width="40%"><B><FONT SIZE=4 >PHONE NO. : </B></FONT></TD>
-<TD Width="60%"><input type="number" REQUIRED placeholder="ENTER YOUR PHONE NO."></TD>
+<TD Width="60%"><input type="number" name="Phone" REQUIRED placeholder="ENTER YOUR PHONE NO."></TD>
 </TR>
 
 
@@ -111,7 +113,7 @@ function myFunction() {
 
 <TD><FONT COLOR=RED >* </FONT></TD>
 <TD Width="40%"><B><FONT SIZE=4 >AADHAR NO. :</B></FONT></TD>
-<TD Width="60%"><input type="number" REQUIRED placeholder="ENTER YOUR  AADHAR NO."></TD>
+<TD Width="60%"><input type="number" name="Aadhaar" REQUIRED placeholder="ENTER YOUR  AADHAR NO."></TD>
 </TR>
 
 
@@ -119,41 +121,41 @@ function myFunction() {
 <TD><FONT COLOR=RED >* </FONT></TD>
  <TD Width="40%"><B><FONT SIZE=4 >D.O.B :</B></FONT></TD>
 
-<TD Width="60%"><input type="DATETIME-LOCAL" REQUIRED></TD>
+<TD Width="60%"><input type="DATETIME-LOCAL" name="Date of Birth" REQUIRED></TD>
 </TR>
 
 
 <TR>
 <TD><FONT COLOR=RED >* </FONT></TD>
 <TD Width="40%"><B><FONT SIZE=4 >COURSE NAME :</B></FONT></TD>
- <TD Width="60%"><SELECT><OPTION>COMPUTER COURSE</OPTION><OPTION>STITCHING COURSE</OPTION><OPTION>TUITION 1 TO 8</OPTION></SELECT></TD>
+ <TD Width="60%"><SELECT name="Course"><OPTION>COMPUTER COURSE</OPTION><OPTION>STITCHING COURSE</OPTION><OPTION>TUITION 1 TO 8</OPTION></SELECT></TD>
 </TR>
 
 
 <TR>
 <TD><FONT COLOR=RED >* </FONT></TD>
 <TD Width="40%"><B><FONT SIZE=4 >GENDER :</B></FONT></TD>
- <TD Width="60%"><input type="RADIO" NAME=A REQUIRED>MALE<br><input type="RADIO" NAME=A>female<br><input type="RADIO" NAME=A>TRANSGENDER</TD>
+ <TD Width="60%"><input type="RADIO" NAME="Gender" value="Male" REQUIRED>MALE<br><input type="RADIO" NAME="Gender" value="Female">female<br><input type="RADIO" NAME="Gender" value="Transgender">TRANSGENDER</TD>
 </TR>
 
 
 <TR>
 <TD><FONT COLOR=RED >* </FONT></TD>
 <TD Width="40%"><B><FONT SIZE=4 >CATEGORY :</B></FONT></TD>
- <TD Width="60%"><SELECT><OPTION>SC</OPTION><OPTION>ST</OPTION><OPTION>OBC</OPTION><OPTION>GENERAL</OPTION></SELECT></TD>
+ <TD Width="60%"><SELECT name="Category"><OPTION>SC</OPTION><OPTION>ST</OPTION><OPTION>OBC</OPTION><OPTION>GENERAL</OPTION></SELECT></TD>
 </TR>
 
 
 <TR>
 <TD><FONT COLOR=RED >* </FONT></TD>
 <TD Width="40%"><B><FONT SIZE=4 >UPLOAD YOUR DOCUMENTS :</B></FONT></TD>
-<TD Width="60%"><input type="FILE" REQUIRED></TD>
+<TD Width="60%"><input type="FILE" name="attachment" REQUIRED></TD>
 </TR>
 
 
 <TR>
 
-<TD Width="6.5%"  Style="Vertical-align:top; margin:0px;"><FONT COLOR=RED>* </FONT>&nbsp;<input type=checkbox REQUIRED style="margin: 0rem;"></TD>
+<TD Width="6.5%"  Style="Vertical-align:top; margin:0px;"><FONT COLOR=RED>* </FONT>&nbsp;<input type=checkbox name="Declaration" value="Agreed" REQUIRED style="margin: 0rem;"></TD>
 
 <TD Width="95%" COLSPAN="2">This is to certify that all the information submitted by me in this Online Registration Application Form is true and correct to the best of my knowledge and belief. If any information, furnished by me in this Online Registration Application Form, submitted by me is found to be incorrect, fake, misleading or illegal at any point of time, I will be solely responsible for any financial, social or legal action that may be taken against me by SOFIA NGO at any point of time. / यह प्रमाणित किया जाता है कि मेरे द्वारा ऑनलाइन पंजीकरण आवेदन प्रपत्र में दी गई सूचना मेरे ज्ञान विश्वास से सत्य व सही है। ऑनलाइन पंजीकरण आवेदन प्रपत्र में यदि मेरे द्वारा प्रदत्त सूचना किसी भी समय त्रुटिपूर्ण, जाली, भ्रामक व अवैध पायी जाती है तो नाइलिट द्वारा मेरे विरुद्ध किसी भी प्रकार की वित्तीय, सामाजिक व वैधानिक कार्यवाई की जा सकती है जिसके लिए मैं पूर्णरूप से उत्तरदाई रहूँगा। </TD>
 </TR>
